@@ -1,0 +1,27 @@
+div{
+    width: 250px;          /* Ancho del div */
+    height: 250px;         /* Alto total aproximado */
+    background-color: #1E90FF;
+    padding: 15px;         /* Espaciado interno */
+}
+
+h2{
+   color: white; 
+   text-align: center;
+}
+
+h4{
+    color: white;
+    text-align: center;
+}
+
+button{
+    background-color: #32CD32;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 auto;       /* ← Centra horizontalmente */
+    display: block;       /* ← Necesario para que el margin funcione */
+}

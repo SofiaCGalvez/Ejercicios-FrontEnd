@@ -1,0 +1,59 @@
+/*
+Regla CSS consta de 2 partes:
+1. Seleccionar
+2. Bloque de declaraciones (son los atributos que vamos a modificar)
+artivuto: valor;
+*/
+
+/*Ejemplos de selector por medio de tags*/
+h1{
+    color:orange;
+    background-color: skyblue;
+}
+
+button{
+    background-color: green;
+    color: white;
+}
+
+/*Otro tipo de selector es el de clase y se ocupa cuando se requiere estilos diferentes*/
+
+.bg-cornflowerblue{
+    background-color: cornflowerblue;
+}
+
+.bg-yellowgreen{
+    background-color: yellowgreen;
+    color:dimgray;
+}
+
+.payasito{
+    background-color: fuchsia;
+    color:blue;
+}
+
+.text-20{
+    font-size: 20px;
+}
+
+.text-32{
+    font-size: 32px;
+}
+
+/*Uso de colores*/
+
+/*Usar colores para el nombre*/
+
+.color-by-name{
+    background-color: coral;
+    color: rebeccapurple;
+    border: thick solid greenyellow;
+}
+
+/*Usar colores con codigo hexadecimal*/
+.color-hex{
+    background-color: coral;
+    color: rebeccapurple;
+}
+
+/*Usar colores con R red G green B blue RGB*/
