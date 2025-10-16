@@ -1,0 +1,60 @@
+.titulo{  
+    background-color: purple;
+    color: white;
+    text-align: center;
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor2{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;                   
+    padding: 10px;
+   
+}
+
+.text{
+    background-color: cyan;
+    color: black;
+    padding: 20px;
+    flex: 1;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+}
+
+.botones{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  /*margin: 10px
+  /*padding: 10px;*/
+}
+
+.buton{
+  margin-top: 10px;
+}
+
+.caveatfont {
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+}
+
+.montserratfont {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+}
+
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 20px;
+  font-style: normal;
+}

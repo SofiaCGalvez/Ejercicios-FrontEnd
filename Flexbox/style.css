@@ -1,0 +1,57 @@
+.body{
+    background-color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.contenedor{
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+    width: 80%;
+    border: solid thick gray;
+    border-radius: 8px;
+   
+
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.caja{
+    display: flex;
+    flex-direction: row;
+}
+
+.caja label{
+    flex-basis: 150px;
+    margin: 5px 0px;
+}
+
+.h2{
+    text-align: center;
+}
+
+.button{
+    background-color: rgb(47, 146, 211);
+    color: white;
+    border: none;
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 500ms;
+}
+
+button:hover{
+    background-color: cadetblue;
+}
+
+.caveatfont{
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+}
