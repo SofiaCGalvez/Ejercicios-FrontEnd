@@ -1,0 +1,41 @@
+.container{
+    width: 90%;
+    height: 90%;
+    display: grid;
+    grid-template-rows: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.item{
+    padding: 60px;
+    margin: 20px;
+    font-size: 50px;
+    border-color: gray;
+    border: medium solid whitesmoke;
+    text-align: center;
+}
+
+.container .item:nth-child(1){
+    border-color: black;
+
+    grid-area: 1/1/2/5;
+}
+
+.container .item:nth-child(2){
+    border-color: black;
+
+    grid-area: 2/1/5/2;
+}
+
+.container .item:nth-child(3){
+    border-color: black;
+
+    grid-area: 2/2/5/5;
+}
+
+.container .item:nth-child(4){
+    border-color: black;
+
+    grid-area: 5/1/6/5;
+}
+
